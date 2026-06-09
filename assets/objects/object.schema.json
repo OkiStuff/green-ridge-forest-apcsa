@@ -1,0 +1,63 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Object schema",
+    "description": "Describe a 3D object",
+    "type": "object",
+    
+    "properties": {
+        "name": {
+            "description": "Name of the object",
+            "type": "string"
+        },
+        
+        "faces": {
+            "description": "Faces of objeet",
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "position": {
+                        "description": "Local position of the face",
+                        "type": "array",
+                        "items": {
+                            "type": "number",
+                            "minItems": 2,
+                            "maxItems": 2
+                        }
+                    },
+                    
+                    "size": {
+                        "description": "Size of the face",
+                        "type": "number"
+                    },
+                    
+                    "orientation": {
+                        "description": "Orientation of the face",
+                        "type": "string",
+                        "enum": ["horizontal", "vertical"]
+                    },
+                    
+                    "sprite": {
+                        "description": "Sprite of the face",
+                        "type": ["string", "null"]
+                    },
+                    
+                    "color": {
+                        "description": "Color of the face",
+                        "type": "array",
+                        
+                        "items": {
+                            "type": "integer",
+                            "minItems": 4,
+                            "maxItems": 4
+                        }
+                    }
+                },
+                
+                "required": ["position", "size", "orientation", "sprite", "color"]
+            }
+        }
+    },
+    
+    "required": ["name", "faces"]
+}

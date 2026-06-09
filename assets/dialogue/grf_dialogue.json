@@ -1,0 +1,794 @@
+{
+    "dialogueSequences": [
+        {
+            "day": 1,
+            "sequences": [
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "A 40 year old man wakes up inside of a cabin deep in the woods to a blizzard at midnight."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "There is nothing but a fireplace and a drawer with a flashlight, some batteries, MRE's, a lighter, and an axe."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "The outside environment is extremely dark with very little space to walk, as the trees grow tightly together."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "It is snowing lightly outside with light wind."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "I need to gather firewood to keep warm in this cabin."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "Those supplies in the drawer should come in handy."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "The man takes his supplies from the drawer, and gets ready to head outside to grab some firewood."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "what kind of footprints are these?"
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "Frightened, the man begins to walk slower and slower until..."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "he finally passes out at the location of the firewood."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "He then transitions into a dream..."
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 2,
+            "sequences": [
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "In his dream, the man lifts his head up off of the ground.",
+                        "All around him is a blank, white canvas of emptiness.",
+                        "Blinking, he notices that ahead of him is a pile of objects that he can't seem to make out exactly what they are."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "The man approaches the desk to investigate.",
+                        "He discovers that his old office desk had somehow turned up in this mysterious, comfortable yet void space.",
+                        "In the pile including his desk was a book titled \"How To Disappear\", with the author's name burned out.",
+                        "A plain dysfunctional monitor, keyboard and mouse, and some other documents are also there.",
+                        "Near the desk is his nametag, written with a date on the bottom."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "It's a pain to be here, but remembering my past...This is a lot better."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "I was crazy for keeping this at work, although they couldn't care less if I left or not."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "A pile of junk."
+                    ]
+                },
+                {
+                    "speaker": "game",
+                    "lines": [
+                        "How many times do I have to tell you it's not detailed enough!? You think this is a joke?? Yababayiptydooyiptydahblahblahblahblahyapyapyap..."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "This chair was my escape. I miss napping on you man."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "Right, this is me. Michael. (11/2/2002)"
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "Michael starts to feel drowsy, with his vision gradually losing quality and his brain feeling like it's going to explode."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "His mind fades to black. Michael's thoughts rush through:"
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "It hurts. I don't know what place I can consider reality anymore."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "Everywhere, I know you're with me. I just pretend you aren't."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "Even now I am a coward. I wonder if Laura thinks I'm scarier than you."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "But I'm not. Because I know you."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "Hey, friend."
+                    ]
+                },
+                {
+                    "speaker": "monster",
+                    "lines": [
+                        "..."
+                    ]
+                },
+                {
+                    "speaker": "laura",
+                    "lines": [
+                        "Honey, we should just go to bed. All sorts of sounds and... things are lurking around in the woods."
+                    ]
+                },
+                {
+                    "speaker": "laura",
+                    "lines": [
+                        "That's the fun part about camping! Isn't it thrilling, Claire?"
+                    ]
+                },
+                {
+                    "speaker": "claire",
+                    "lines": [
+                        "Yeah!! Look pops, I made a gift for you!"
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "That's a wonderful bunch of twigs! It must've taken you a long time to find them."
+                    ]
+                },
+                {
+                    "speaker": "claire",
+                    "lines": [
+                        "They're wooden flowers, actually."
+                    ]
+                },
+                {
+                    "speaker": "laura",
+                    "lines": [
+                        "Don't be silly, sweetie. But, anything that seems like an illusion could be real."
+                    ]
+                },
+                {
+                    "speaker": "laura",
+                    "lines": [
+                        "You just gotta put your mind to it!!"
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "..."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "Right."
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 3,
+            "sequences": [
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "Michael gets up to realize that he may have been asleep for the entirety of the second day, as it still appears to be nighttime.",
+                        "Weakened and freezing, Michael collects just enough firewood to get through the night and crawls towards the house.",
+                        "Realizing that the monster is in the vicinity and walking through the natural areas of the forest, Michael approaches the cabin carefully."
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 4,
+            "sequences": [
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "Michael wakes up in the dark morning, to discover that outside is blocked out by a strong blizzard.",
+                        "The immense snow has blocked the door. Michael knows he cannot exit the cabin."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "I should probably light the fireplace again... It's getting quite cold."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "I'm hungry, but I shouldn't eat this without heating it up."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "I'm hungry. I'll heat this up over the fire to eat."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "I would be chopping down trees, but there's a blizzard outside.",
+                        "...",
+                        "And even if there was no blizzard..."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "This thing won't turn on... I should replace the batteries."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "I should put this in my jacket just in case."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "I miss this feeling.",
+                        "Laura... Claire..."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "Michael is awakened by several knocks on the door."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "...!",
+                        "The blizzard's stopped, but the snow hasn't melted...",
+                        "Who could possibly be here?",
+                        "...So it's already time."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "Michael sneaks his way across the cabin and picks up the axe.",
+                        "As Michael approaches the door, the music intensifies.",
+                        "Michael opens the door to see something inconceivable...",
+                        "All of the snow has vanished. So has all the trees, rocks, footprints, everything above the ground.",
+                        "What lies ahead is a dark, foggy abyss with leaves scattered all across the ground."
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 5,
+            "sequences": [
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "wielding the axe, Michael keeps walking forward into the abyss."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "Strangely, he is still able to see his own arms and the axe, but besides himself, nothing else can be seen."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "Everything is pitch black."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "Hearing nothing but his wavering breath and the creepy crunching of the leaves, Michael's brain is rushed with adrenaline."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "Show yourself already!!"
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "..."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "..."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "..."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        ""
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        ""
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "what do you want from me?"
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "I just wanted to spend some time with my family..."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "Michael begins to sob."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "Laura... Claire... Please forgive me..."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "I don't know why I did that... I wanted to survive so badly..."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "I should have protected you."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "..."
+                    ]
+                },
+                {
+                    "speaker": "narration",
+                    "lines": [
+                        "Strange sounds start playing just in front of Michael. He looks up, to see his Laura reaching out her hand."
+                    ]
+                },
+                {
+                    "speaker": "monster",
+                    "lines": [
+                        "we're not angry, MICHAEL."
+                    ]
+                },
+                {
+                    "speaker": "monster",
+                    "lines": [
+                        "I STILL LOVE YOU JUST AS MUCH AS I EVER HAVE..."
+                    ]
+                },
+                {
+                    "speaker": "monster",
+                    "lines": [
+                        "COME CLOSER, DAD!"
+                    ]
+                },
+                {
+                    "speaker": "monster",
+                    "lines": [
+                        "I want to hug you!"
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "Laura..."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "..."
+                    ]
+                },
+                {
+                    "speaker": "michael",
+                    "lines": [
+                        "Die, you freak..."
+                    ]
+                }
+            ]
+        }
+    ],
+    "dialogueChoices": [
+        {
+            "day": 3,
+            "prompts": [
+                {
+                    "speaker": "game",
+                    "lines": [
+                        "While approaching the cabin, you should hide behind..."
+                    ],
+                    "choices": [
+                        "Hide behind warped trees",
+                        "Hide behind normal trees",
+                        "Run straight to the cabin"
+                    ],
+                    "consequences": [
+                        {
+                            "sequenceKey": "day3_warped_trees",
+                            "speaker": "narration",
+                            "lines": [
+                                "Michael then musters up just enough energy to get up and open the door, and when he enters he falls right back down.",
+                                "At the fireplace, Michael lights it and fuels it with the firewood.",
+                                "Whatever was out there didn't seem to notice him by taking shelter behind the warped trees."
+                            ]
+                        },
+                        {
+                            "sequenceKey": "day3_normal_trees",
+                            "speaker": "narration",
+                            "lines": [
+                                "The normal trees don't provide enough cover. Michael feels a cold presence just behind him.",
+                                "He sprints the last few yards to the cabin, heart pounding.",
+                                "At the fireplace, Michael lights it with shaking hands, constantly looking over his shoulder."
+                            ]
+                        },
+                        {
+                            "sequenceKey": "day3_run_straight",
+                            "speaker": "narration",
+                            "lines": [
+                                "Michael runs directly to the cabin, exposed and vulnerable.",
+                                "He feels something brush against his back just as he reaches the door.",
+                                "Inside, he slams the door shut and collapses, breathing heavily.",
+                                "His hands shake uncontrollably as he struggles to light the fire."
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "speaker": "game",
+                    "lines": [
+                        "Before sleeping, you should..."
+                    ],
+                    "choices": [
+                        "Close the door and put out the fire",
+                        "Leave the door open",
+                        "Leave the fire burning"
+                    ],
+                    "consequences": [
+                        {
+                            "sequenceKey": "day3_close_door_put_out_fire",
+                            "speaker": "michael",
+                            "lines": [
+                                "That thing took everything from us.",
+                                "I need to be careful. Better safe than sorry."
+                            ]
+                        },
+                        {
+                            "sequenceKey": "day3_leave_door_open",
+                            "speaker": "michael",
+                            "lines": [
+                                "That thing took everything from us.",
+                                "Maybe... I should just get this over with..."
+                            ]
+                        },
+                        {
+                            "sequenceKey": "day3_leave_fire_burning",
+                            "speaker": "michael",
+                            "lines": [
+                                "That thing took everything from us.",
+                                "I need to keep warm... can't risk the fire going out."
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 5,
+            "prompts": [
+                {
+                    "speaker": "game",
+                    "lines": [
+                        "What will you do?"
+                    ],
+                    "choices": [
+                        "Attack the monster",
+                        "Embrace them",
+                        "Run away"
+                    ],
+                    "consequences": [
+                        {
+                            "sequenceKey": "day5_attack",
+                            "speaker": "michael",
+                            "lines": [
+                                "Laura...",
+                                "...",
+                                "Die, you freak."
+                            ]
+                        },
+                        {
+                            "sequenceKey": "day5_embrace",
+                            "speaker": "michael",
+                            "lines": [
+                                "Laura...",
+                                "Claire...",
+                                "I've missed you so much..."
+                            ]
+                        },
+                        {
+                            "sequenceKey": "day5_run",
+                            "speaker": "michael",
+                            "lines": [
+                                "No!",
+                                "You're not them!",
+                                "I have to get away!"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "consequenceSequences": {
+        "day3_warped_trees": [
+            {
+                "speaker": "narration",
+                "lines": [
+                    "Michael then musters up just enough energy to get up and open the door, and when he enters he falls right back down.",
+                    "At the fireplace, Michael lights it and fuels it with the firewood."
+                ]
+            },
+            {
+                "speaker": "michael",
+                "lines": [
+                    "That thing took everything from us."
+                ]
+            },
+            {
+                "speaker": "narration",
+                "lines": [
+                    "Tired and still shaking from the cold, Michael decides to go back to sleep."
+                ]
+            }
+        ],
+        "day3_normal_trees": [
+            {
+                "speaker": "narration",
+                "lines": [
+                    "The normal trees don't provide enough cover. Michael feels a cold presence just behind him.",
+                    "He sprints the last few yards to the cabin, heart pounding.",
+                    "At the fireplace, Michael lights it with shaking hands, constantly looking over his shoulder."
+                ]
+            },
+            {
+                "speaker": "michael",
+                "lines": [
+                    "It saw me. I know it saw me."
+                ]
+            },
+            {
+                "speaker": "narration",
+                "lines": [
+                    "Barely able to calm his nerves, Michael eventually falls into a fitful sleep."
+                ]
+            }
+        ],
+        "day3_run_straight": [
+            {
+                "speaker": "narration",
+                "lines": [
+                    "Michael runs directly to the cabin, exposed and vulnerable.",
+                    "He feels something brush against his back just as he reaches the door.",
+                    "Inside, he slams the door shut and collapses, breathing heavily.",
+                    "His hands shake uncontrollably as he struggles to light the fire."
+                ]
+            },
+            {
+                "speaker": "michael",
+                "lines": [
+                    "It touched me... God, it touched me..."
+                ]
+            },
+            {
+                "speaker": "narration",
+                "lines": [
+                    "Michael huddles by the fire, jumping at every sound, eventually passing out from exhaustion."
+                ]
+            }
+        ],
+        "day3_close_door_put_out_fire": [
+            {
+                "speaker": "michael",
+                "lines": [
+                    "Better safe than sorry. Can't risk attracting anything with the fire light."
+                ]
+            },
+            {
+                "speaker": "narration",
+                "lines": [
+                    "Michael carefully extinguishes the fire and secures the door before settling in for the night.",
+                    "Tired and still shaking from the cold, he drifts into an uneasy sleep."
+                ]
+            }
+        ],
+        "day3_leave_door_open": [
+            {
+                "speaker": "michael",
+                "lines": [
+                    "Maybe... I should just get this over with..."
+                ]
+            },
+            {
+                "speaker": "narration",
+                "lines": [
+                    "Michael leaves the door slightly ajar, a cold draft seeping into the cabin.",
+                    "Despite the danger, he falls into a deep, almost peaceful sleep."
+                ]
+            }
+        ],
+        "day3_leave_fire_burning": [
+            {
+                "speaker": "michael",
+                "lines": [
+                    "I need to keep warm... can't risk the fire going out."
+                ]
+            },
+            {
+                "speaker": "narration",
+                "lines": [
+                    "Michael adds extra wood to the fire before settling in for the night.",
+                    "The crackling flames cast dancing shadows across the walls as he drifts off to sleep."
+                ]
+            }
+        ],
+        "day5_attack": [
+            {
+                "speaker": "narration",
+                "lines": [
+                    "The wife and daughter warp together and transform into the monster.",
+                    "Michael takes a few steps back, and then pulls out the axe.",
+                    "Michael takes several vicious swings at the creature, who for some reason did not flinch and let the axe hit it.",
+                    "The creature \"dies\" with a decapitated head, severed limbs, and lies in a pool of blood.",
+                    "Michael's vision blurs, and once again in the creature's place lies what looks like to be the corpses of his wife and daughter."
+                ]
+            },
+            {
+                "speaker": "narration",
+                "lines": [
+                    "Michael drops the axe and screams in horror.",
+                    "Michael takes one more look at the bodies and the axe, then picks up the axe.",
+                    "Michael takes a big swing of the axe at his own head, ending his life and the game."
+                ]
+            }
+        ],
+        "day5_embrace": [
+            {
+                "speaker": "narration",
+                "lines": [
+                    "Michael drops the axe and steps forward, arms outstretched.",
+                    "As he embraces the figures of his wife and daughter, they melt into his arms, their forms shifting and warping.",
+                    "A strange warmth spreads through Michael's body as he feels himself becoming one with the creature.",
+                    "His consciousness begins to fade, a peaceful smile on his face."
+                ]
+            },
+            {
+                "speaker": "narration",
+                "lines": [
+                    "Days later, a hiker discovers the cabin.",
+                    "Inside lies Michael's body, frozen with a serene expression.",
+                    "Strange, tree-like growths have begun sprouting from his fingertips and eyes.",
+                    "The forest has claimed another."
+                ]
+            }
+        ],
+        "day5_run": [
+            {
+                "speaker": "narration",
+                "lines": [
+                    "Michael turns and runs, blindly fleeing through the darkness.",
+                    "But there is nowhere to go in the infinite void.",
+                    "He runs until his legs give out, collapsing onto the leaf-covered ground.",
+                    "The sounds of footsteps approach from behind."
+                ]
+            },
+            {
+                "speaker": "monster",
+                "lines": [
+                    "YOU CAN'T ESCAPE US, MICHAEL.",
+                    "WE ARE FAMILY, AFTER ALL."
+                ]
+            },
+            {
+                "speaker": "narration",
+                "lines": [
+                    "As Michael turns to face the creature, he sees only his own reflection in its many eyes.",
+                    "Understanding dawns on him at last as the darkness consumes him completely."
+                ]
+            }
+        ]
+    }
+}

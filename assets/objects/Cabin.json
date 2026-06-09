@@ -1,0 +1,13 @@
+{
+    "name": "Cabin",
+    "faces":
+    [
+        {
+            "position": [0, 2.5],
+            "size": 5,
+            "orientation": "horizontal",
+            "sprite": null,
+            "color": [22, 11, 6, 255]
+        },
+    ]
+}
